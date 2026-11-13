@@ -1,24 +1,24 @@
 class Rdc < Formula
   desc "Rossum Deployment as Code -- CLI for snapshotting and deploying Rossum.ai configurations"
   homepage "https://github.com/mrtnzlml/rdc"
-  version "0.15.1"
+  version "0.16.0"
   license "WTFPL"
 
   on_macos do
     on_arm do
-      url "https://github.com/mrtnzlml/rdc/releases/download/v0.15.1/rdc-0.15.1-aarch64-apple-darwin.tar.gz"
-      sha256 "bfad3fbe9a7155e1fded9e4d669bf044222001e1acf4b1cce6b0dab89ddaf987"
+      url "https://github.com/mrtnzlml/rdc/releases/download/v0.16.0/rdc-0.16.0-aarch64-apple-darwin.tar.gz"
+      sha256 "c9324b62eb5395d0196720111839fd7f25440fcd22b10f9e4bdd689d178536b3"
     end
     on_intel do
-      url "https://github.com/mrtnzlml/rdc/releases/download/v0.15.1/rdc-0.15.1-x86_64-apple-darwin.tar.gz"
-      sha256 "e5dc28534fccd359aa98a1843f7a1f447a82ab16542e4f6db55a0f8d00541720"
+      url "https://github.com/mrtnzlml/rdc/releases/download/v0.16.0/rdc-0.16.0-x86_64-apple-darwin.tar.gz"
+      sha256 "0fab65d05cf1baff48c613c3882874a20159bd342219254a80bac77c35cafaab"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/mrtnzlml/rdc/releases/download/v0.15.1/rdc-0.15.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4a7f31cd5d7c75df4ba3f9c21f1c633a39663377ec09a7ec75635ef8545cb7d0"
+      url "https://github.com/mrtnzlml/rdc/releases/download/v0.16.0/rdc-0.16.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bc9f53a0d6cd319a200f215e58eddf595fe3e4a833bb4a15bfdabae41e3a83b0"
     end
   end
 
